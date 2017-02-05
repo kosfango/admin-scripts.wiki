@@ -1,3 +1,5 @@
+# Copy-pasted from [original source](https://vitobotta.com/easier-backups-duplicity-xtrabackup/#sthash.CXkV3kWo.dpbs)
+
 # xtrabackup 
 Xtrabackup is a great tool for taking backups (both full and incremental) of your MySQL databases without bringing them offline. When you first launch the script – admin-scripts/backup/xtrabackup.sh – without arguments, it will generate the simple configuration file as ~/.xtrabackup.config, containing the following configuration settings – you only need to set the MySQL credentials, customise the paths of source and destination, and choose how many backup chains to keep:
 
